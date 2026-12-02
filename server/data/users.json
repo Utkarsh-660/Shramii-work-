@@ -1,0 +1,28 @@
+[
+  {
+    "id": "018ab485-3e4d-4ada-97d6-aa86ac52430c",
+    "name": "utkarsh",
+    "email": "utkarsh.sharma121314@gmail.com",
+    "passwordHash": "$2b$10$1R65qojy/yixM/GOrsiPGelOnQtZxf2WtcHCxMQbaSCq/yveUM2ji",
+    "role": "customer",
+    "createdAt": "2026-12-01T19:08:48.186Z"
+  },
+  {
+    "id": "27274632-0cda-4ec7-9ec8-6621f4c4ef23",
+    "name": "Admin User",
+    "email": "admin@shramii.com",
+    "passwordHash": "$2b$10$kLvFC/9jdZmtD2AIFZv1aO8VjIe37CjLE8hYlRswPCdqZwrBFE5Fy",
+    "role": "ADMIN",
+    "createdAt": "2026-12-01T20:06:48.794Z"
+  },
+  {
+    "id": "b13b701f-08dc-4147-bab8-159b437a45c7",
+    "name": "Utkarsh sharma",
+    "email": "utkarsh.sharma1214@gmail.com",
+    "passwordHash": "$2b$10$OZJK12k27i1JrFarqze/A.91j4Mo.MCHoNPFLtkoooFz5No/81cdm",
+    "role": "AGENT",
+    "createdAt": "2026-12-02T04:27:06.340Z",
+    "phone": "+917905344358",
+    "vehicle": "dl-014"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ORD-8348AE28",
+    "customerId": "018ab485-3e4d-4ada-97d6-aa86ac52430c",
+    "pickupAddress": "M77X+8W East Campus GGSIPU",
+    "pickupContactName": "Utkarsh sharma",
+    "pickupContactPhone": "+917905344358",
+    "deliveryAddress": "M77X+8W East Campus GGSIPU",
+    "recipientName": "utkash",
+    "recipientPhone": "+917905344358",
+    "packageType": "Electronics",
+    "packageDescription": "batttery",
+    "weight": 0.2,
+    "status": "PICKED_UP",
+    "assignedAgentId": "b13b701f-08dc-4147-bab8-159b437a45c7",
+    "createdAt": "2026-12-01T19:50:32.588Z",
+    "updatedAt": "2026-12-02T04:43:49.093Z"
+  }
+]
